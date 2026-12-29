@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:30:27.224Z",
+ "updated": "2026-12-29T22:02:59.098Z",
  "sources": [
   {
    "id": "blabbermouth",
@@ -69,7 +69,7 @@
    "name": "Metal Express Radio",
    "region": "europe",
    "site": "https://www.metalexpressradio.com",
-   "ok": false
+   "ok": true
   },
   {
    "id": "metalwani",
@@ -88,7 +88,427 @@
  ],
  "items": [
   {
-   "id": "blabbermouth-0-1798493258000",
+   "id": "blabbermouth-0-1798579902000",
+   "title": "Former GHOST Bassist LINTON RUBINO Looks Back On His Firing And Lawsuit Coverage: 'I Moved On Long Ago'",
+   "url": "https://blabbermouth.net/news/former-ghost-bassist-linton-rubino-looks-back-on-his-firing-and-lawsuit-coverage-i-moved-on-long-ago",
+   "date": "2026-12-29T21:31:42.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "Former GHOST bassist and current PRIEST mastermind Linton Rubino — who performs with PRIEST onstage under the masked persona Mercury — has spoken candidly about his tenure in GHOST, his 2015 dismissal, the emotional…",
+   "image": "https://assets.blabbermouth.net/media/mercurypriestdec2026_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-1-1798577482000",
+   "title": "TESTAMENT's CHUCK BILLY Still Uses Same 40-Minute Vocal Warm-Up Tape Twice Before Every Show After More Than 40 Years",
+   "url": "https://blabbermouth.net/news/testaments-chuck-billy-still-uses-same-40-minute-vocal-warm-up-tape-twice-before-every-show-after-more-than-40-years",
+   "date": "2026-12-29T20:51:22.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "TESTAMENT frontman Chuck Billy has opened up about the vocal warm-up ritual that has preserved his powerhouse voice for more than four decades — as well as the strict lifestyle shift he makes every time he leaves home…",
+   "image": "https://assets.blabbermouth.net/media/chuckbillytalkdec2026_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-2-1798575439000",
+   "title": "BROTHER CANE's DAMON JOHNSON Explains Why Band Split In 1998 And Reflects On Making 'Magnolia Medicine' After 28 Years",
+   "url": "https://blabbermouth.net/news/brother-canes-damon-johnson-explains-why-band-split-in-1998-and-reflects-on-making-magnolia-medicine-after-28-years",
+   "date": "2026-12-29T20:17:19.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "BROTHER CANE frontman Damon Johnson has opened up about why the Birmingham, Alabama rock outfit called it quits in 1998 despite a run of mainstream rock radio hits, as well as the personal and creative journey behind…",
+   "image": "https://assets.blabbermouth.net/media/damonjohnsonlouderdec2026_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-3-1798573369000",
+   "title": "ENTHEOS Singer CHANEY CRABB On Being Completely Self-Taught And Her Diverse Vocal Influences: 'I've Never Had One Vocal Lesson In My Entire Life'",
+   "url": "https://blabbermouth.net/news/entheos-singer-chaney-crabb-on-being-completely-self-taught-and-her-diverse-vocal-influences-ive-never-had-one-vocal-lesson-in-my-entire-life",
+   "date": "2026-12-29T19:42:49.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "ENTHEOS frontwoman Chaney Crabb has revealed that her versatile vocal approach — spanning clean melodies, guttural growls and searing screams — was developed entirely without formal instruction, shaped instead by years…",
+   "image": "https://assets.blabbermouth.net/media/chaneycrabbdec2026_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-4-1798571693000",
+   "title": "CLUTCH's NEIL FALLON On Making 'Wasted Lands' With Producer MACHINE, Shelving Songs And Early Backlash To 'Spacegrass'",
+   "url": "https://blabbermouth.net/news/clutchs-neil-fallon-on-making-wasted-lands-with-producer-machine-shelving-songs-and-early-backlash-to-spacegrass",
+   "date": "2026-12-29T19:14:53.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "CLUTCH frontman Neil Fallon has opened up about reuniting with producer Gene \"Machine\" Freeman for the Maryland rockers' 14th studio album, \"Wasted Lands\", revealing that the band scrapped a sizable batch of songs…",
+   "image": "https://assets.blabbermouth.net/media/neilfallonjaidec2026_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-5-1798570477000",
+   "title": "DISFEAR's UFFE CEDERLUND And BJÖRN PETERSON On 'The Last Nail', Honoring Fallen Bandmates And Continuing Forward",
+   "url": "https://blabbermouth.net/news/disfears-uffe-cederlund-and-bjorn-peterson-on-the-last-nail-honoring-fallen-bandmates-and-continuing-forward",
+   "date": "2026-12-29T18:54:37.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "Swedish crust punk and D-beat veterans DISFEAR — co-founder and guitarist Björn Peterson and guitarist Uffe Cederlund — recently spoke with Ghost Cult Magazine's Chris Elliott for nearly an hour shortly before the…",
+   "image": "https://assets.blabbermouth.net/media/disfeardec2026_420x237.jpg"
+  },
+  {
+   "id": "angrymetalguy-6-1798568702000",
+   "title": "Sentynel, Twelve, and Saunders’ Top Ten(ish) of 2026",
+   "url": "https://www.angrymetalguy.com/sentynel-twelve-and-saunders-top-tenish-of-2026/",
+   "date": "2026-12-29T18:25:02.000Z",
+   "source": "angrymetalguy",
+   "sourceName": "Angry Metal Guy",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "Sentynel This has been a weird year. In terms of music, I’ve liked a lot of albums and yet not been blown away very much. In a typical year, I’d have had a lot less trouble sorting the order of my list out—numbers 2…",
+   "image": "https://www.angrymetalguy.com/wp-content/uploads/2019/03/sentynel-avatar-300x300.png"
+  },
+  {
+   "id": "metalinjection-7-1798566644000",
+   "title": "Loathe Shout Out Meshuggah, Steely Dan, The Fall of Troy + More In ‘What’s In My Bag’",
+   "url": "https://metalinjection.net/news/loathe-shout-out-meshuggah-steely-dan-the-fall-of-troy-more-in-whats-in-my-bag",
+   "date": "2026-12-29T17:50:44.000Z",
+   "source": "metalinjection",
+   "sourceName": "Metal Injection",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "British nu-metalcore band Loathe were recent guests on Amoeba Music's What's In My Bag? series, where they venture through the store picking up some of their favorite records. For a […] The post Loathe Shout Out…",
+   "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2025/07/Loathe-2025-1024x576.png"
+  },
+  {
+   "id": "blabbermouth-8-1798566630000",
+   "title": "P.O.D.'s SONNY SANDOVAL On Upcoming Album: 'As We Continue To Drop More Singles, You'll See More Of The Dynamic And The Melody And The Groove'",
+   "url": "https://blabbermouth.net/news/p-o-d-s-sonny-sandoval-on-upcoming-album-as-we-continue-to-drop-more-singles-youll-see-more-of-the-dynamic-and-the-melody-and-the-groove",
+   "date": "2026-12-29T17:50:30.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "interview",
+   "excerpt": "P.O.D. frontman Sonny Sandoval says fans have only heard one facet of the San Diego band's upcoming twelfth studio album through its punishing recent singles \"Outbreak\" and \"Vampires & Parasites\", promising that future…",
+   "image": "https://assets.blabbermouth.net/media/sonnysandovaldec2026wall_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-9-1798564266000",
+   "title": "BURNING WITCHES Announce New Singer KIM JENNETT",
+   "url": "https://blabbermouth.net/news/burning-witches-announce-new-singer-kim-jennett",
+   "date": "2026-12-29T17:11:06.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "lineup",
+   "excerpt": "Multi-national traditional/power metal band BURNING WITCHES has announced British vocalist Kim Jennett as its new permanent lead singer. On Tuesday, December 29, BURNING WITCHES unveiled the news via social media…",
+   "image": "https://assets.blabbermouth.net/media/burningwitchesdec2026_420x237.jpg"
+  },
+  {
+   "id": "metalwani-10-1798564047000",
+   "title": "Neal Schon Says He Spent $4 Million of His Own Money to Protect JOURNEY",
+   "url": "https://metalwani.com/2026/12/neal-schon-4-million-journey-trademark.html",
+   "date": "2026-12-29T17:07:27.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "interview",
+   "excerpt": "Neal Schon has added his own chapter to the story of how the war inside JOURNEY ended, and it comes with a price tag. In the Neal Schon $4 million claim, the guitarist says he poured that much of his personal money into…",
+   "image": ""
+  },
+  {
+   "id": "metalinjection-11-1798563898000",
+   "title": "Metal Injection's Top 10 Vinyl Releases of 2026",
+   "url": "https://metalinjection.net/exclusive-2/metal-injections-top-10-vinyl-releases-of-2026",
+   "date": "2026-12-29T17:04:58.000Z",
+   "source": "metalinjection",
+   "sourceName": "Metal Injection",
+   "region": "americas",
+   "category": "release",
+   "excerpt": "A lot of great records hit wax this year. Here are our ten favorites. The post Metal Injection's Top 10 Vinyl Releases of 2026 appeared first on Metal Injection .",
+   "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/top-10-records-2026-landscape-1280x720-1-1024x576.png"
+  },
+  {
+   "id": "metalwani-12-1798563832000",
+   "title": "Sebastian Bach Says Dave Grohl Told Him Much of Metal’s War With Grunge Was \"Media Driven\"",
+   "url": "https://metalwani.com/2026/12/sebastian-bach-dave-grohl-metal-grunge.html",
+   "date": "2026-12-29T17:03:52.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "interview",
+   "excerpt": "Was the great war between metal and grunge ever as real as fans were led to believe? Sebastian Bach says one of the people on the other side of it told him otherwise. In the Sebastian Bach Dave Grohl story, the former…",
+   "image": ""
+  },
+  {
+   "id": "metalwani-13-1798563765000",
+   "title": "Ex-BOLT THROWER Singer Karl Willetts Slams James Hetfield for Avoiding Politics: “He Can F*ck Himself”",
+   "url": "https://metalwani.com/2026/12/karl-willetts-james-hetfield-politics.html",
+   "date": "2026-12-29T17:02:45.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "news",
+   "excerpt": "The James Hetfield politics debate has a furious new voice. Karl Willetts , the former BOLT THROWER singer who now fronts MEMORIAM , has torn into the METALLICA frontman for keeping his views off the stage, claiming…",
+   "image": ""
+  },
+  {
+   "id": "blabbermouth-14-1798562152000",
+   "title": "Death Metal Pioneer CHRIS REIFERT Of DEATH And AUTOPSY To Release Autobiography In 2027: 'I Have A Head Full Of Crazy Stories'",
+   "url": "https://blabbermouth.net/news/death-metal-pioneer-chris-reifert-of-death-and-autopsy-to-release-autobiography-in-2027-i-have-a-head-full-of-crazy-stories",
+   "date": "2026-12-29T16:35:52.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "release",
+   "excerpt": "Bazillion Points Books has announced the upcoming release of death metal pioneer Chris Reifert's autobiography. Preorders for the as-yet-untitled memoir will ship in April 2027 ahead of a worldwide release in summer…",
+   "image": "https://assets.blabbermouth.net/media/chrisreifertdec2026press_420x237.jpg"
+  },
+  {
+   "id": "metalde-15-1798560663000",
+   "title": "[News] Tony Martin sollte auf Tony Iommis Soloalbum singen",
+   "url": "https://www.metal.de/news/tony-martin-sollte-auf-tony-iommis-soloalbum-singen-646823/",
+   "date": "2026-12-29T16:11:03.000Z",
+   "source": "metalde",
+   "sourceName": "Metal.de",
+   "region": "europe",
+   "category": "news",
+   "excerpt": "Auch 2026 haben die ehemaligen BLACK-SABBATH-Kollegen Tony und Tony eine Zusammenarbeit versucht. Der Beitrag Tony Martin sollte auf Tony Iommis Soloalbum singen erschien zuerst auf metal.de .",
+   "image": "https://www.metal.de/images/2024/05/23/black-sabbath-bandfoto-1989-pete-cronin-450x300.jpg"
+  },
+  {
+   "id": "metalde-16-1798560048000",
+   "title": "[Special] Die persönliche Top 10 von …",
+   "url": "https://www.metal.de/specials/die-persoenliche-top-10-von-6-646134/",
+   "date": "2026-12-29T16:00:48.000Z",
+   "source": "metalde",
+   "sourceName": "Metal.de",
+   "region": "europe",
+   "category": "review",
+   "excerpt": "Musik ist mehr als nur das, was man mit der eigenen Band auf die Bühne bringt. Auch Elena Cor Tauri von CRESCENDIUM hat abseits ihrer Band ganz eigene musikalische Favoriten, die sie begleiten und begeistern. Für unsere…",
+   "image": "https://www.metal.de/images/2026/12/21/Crescendium-450x300.png"
+  },
+  {
+   "id": "invisibleoranges-17-1798559945000",
+   "title": "Downfall of Nur Pleads for the Planet on “And the Firmament will Burn to Quench the Pain of this Earth” (Album Review)",
+   "url": "https://www.invisibleoranges.com/downfall-of-nur-pleads-for-the-planet-on-and-the-firmament-will-burn-to-quench-the-pain-of-this-earth-album-review/",
+   "date": "2026-12-29T15:59:05.000Z",
+   "source": "invisibleoranges",
+   "sourceName": "Invisible Oranges",
+   "region": "americas",
+   "category": "release",
+   "excerpt": "Since forming Downfall of Nur in Buenos Aires in 2013, sole member Antonio Sanna has explored Sardinian folklore, history, and imagery through an atmospheric black metal lens. With prior releases running over 40 minutes…",
+   "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/12/29/Downfall-of-Nur-And-the-Firmament.jpg"
+  },
+  {
+   "id": "metalinjection-18-1798558097000",
+   "title": "Poppy on \"End of You\" Grammy Nomination: \"It Feels Like a Significant Moment For the Genre\"",
+   "url": "https://metalinjection.net/news/poppy-on-end-of-you-grammy-nomination-it-feels-like-a-significant-moment-for-the-genre",
+   "date": "2026-12-29T15:28:17.000Z",
+   "source": "metalinjection",
+   "sourceName": "Metal Injection",
+   "region": "americas",
+   "category": "release",
+   "excerpt": "Even if you're the type to bemoan the Grammys, you probably saw a couple of weeks ago that they released the full nomination list for the upcoming 69th edition of […] The post Poppy on \"End of You\" Grammy Nomination:…",
+   "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2025/08/PHrNsdH4zNzbkzjQSFZ7fS-970-80.jpg.webp"
+  },
+  {
+   "id": "metalde-19-1798557357000",
+   "title": "[Galerie] Accept – 50th Anniversary Tour 2026 in Offenbach",
+   "url": "https://www.metal.de/bilder/accept-50th-anniversary-tour-2026-in-offenbach-646261/",
+   "date": "2026-12-29T15:15:57.000Z",
+   "source": "metalde",
+   "sourceName": "Metal.de",
+   "region": "europe",
+   "category": "tour",
+   "excerpt": "Der Beitrag Accept – 50th Anniversary Tour 2026 in Offenbach erschien zuerst auf metal.de .",
+   "image": "https://www.metal.de/images/2026/12/22/accept-2026-offenbach-stadthalle-6303-450x300.jpg"
+  },
+  {
+   "id": "blabbermouth-20-1798556950000",
+   "title": "THE BERZERKER's LUKE KENNY On Band's Comeback, Future Music And U.S. Touring Prospects",
+   "url": "https://blabbermouth.net/news/the-berzerkers-luke-kenny-on-bands-comeback-future-music-and-u-s-touring-prospects",
+   "date": "2026-12-29T15:09:10.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "Australian industrial death metal and speedcore pioneers THE BERZERKER returned to the stage in 2026 after nearly two decades away, and founder Luke Kenny has now opened up about what sparked the unexpected reunion — as…",
+   "image": "https://assets.blabbermouth.net/media/theberzerkerdec2026_420x237.jpg"
+  },
+  {
+   "id": "metalde-21-1798556924000",
+   "title": "[Galerie] Dynazty – 50th Anniversary Tour 2026 in Offenbach",
+   "url": "https://www.metal.de/bilder/dynazty-50th-anniversary-tour-2026-in-offenbach-646263/",
+   "date": "2026-12-29T15:08:44.000Z",
+   "source": "metalde",
+   "sourceName": "Metal.de",
+   "region": "europe",
+   "category": "tour",
+   "excerpt": "Der Beitrag Dynazty – 50th Anniversary Tour 2026 in Offenbach erschien zuerst auf metal.de .",
+   "image": "https://www.metal.de/images/2026/12/22/dynazty-2026-offenbach-stadthalle-5859-450x300.jpg"
+  },
+  {
+   "id": "metalde-22-1798556787000",
+   "title": "[Galerie] Enforcer – 50th Anniversary Tour 2026 in Offenbach",
+   "url": "https://www.metal.de/bilder/enforcer-50th-anniversary-tour-2026-in-offenbach-646264/",
+   "date": "2026-12-29T15:06:27.000Z",
+   "source": "metalde",
+   "sourceName": "Metal.de",
+   "region": "europe",
+   "category": "tour",
+   "excerpt": "Der Beitrag Enforcer – 50th Anniversary Tour 2026 in Offenbach erschien zuerst auf metal.de .",
+   "image": "https://www.metal.de/images/2026/12/22/enforcer-2026-offenbach-stadthalle-5700-450x300.jpg"
+  },
+  {
+   "id": "metalwani-23-1798555264000",
+   "title": "Reb Beach Was So Broke After WINGER That Kip Winger Lent Him $500: \"I Sold All My Guitars\"",
+   "url": "https://metalwani.com/2026/12/kip-winger-loan-reb-beach.html",
+   "date": "2026-12-29T14:41:04.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "news",
+   "excerpt": "Before he became a member of Alice Cooper ‘s band, Reb Beach could not even afford the flight to the audition. It took a favour from an old bandmate to get him there. The Kip Winger loan story, which the guitarist told…",
+   "image": ""
+  },
+  {
+   "id": "metalwani-24-1798555257000",
+   "title": "Sheila Lussier, Former Fiancée of WARRANT’s Jani Lane, Reportedly Dead at 60",
+   "url": "https://metalwani.com/2026/12/sheila-lussier-jani-lane-fiancee-dead.html",
+   "date": "2026-12-29T14:40:57.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "news",
+   "excerpt": "Sheila Lussier , the former model and actress who was once engaged to late WARRANT singer Jani Lane , has reportedly died at the age of 60. Metal Sludge reported the news on December 28. No cause of death has been…",
+   "image": ""
+  },
+  {
+   "id": "metalwani-25-1798555249000",
+   "title": "Erik Grönwall Mocks Big-Ego Singers, and New SKID ROW Frontman Justin Sargent Replies: \"Notes, Taken\"",
+   "url": "https://metalwani.com/2026/12/erik-gronwall-video-justin-sargent.html",
+   "date": "2026-12-29T14:40:49.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "lineup",
+   "excerpt": "A new Erik Grönwall video pokes fun at singers who think the whole show is about them, and the man who now has his old job was quick to join in. The former SKID ROW frontman shared the comedy clip on Instagram , where…",
+   "image": ""
+  },
+  {
+   "id": "metalwani-26-1798555244000",
+   "title": "Slash’s Ex-Wife Claims $142,429 in GUNS N’ ROSES Income Is Missing From His Financial Records",
+   "url": "https://metalwani.com/2026/12/slash-spousal-support-missing-income.html",
+   "date": "2026-12-29T14:40:44.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "news",
+   "excerpt": "The Slash spousal support fight has a new number at its centre: $142,429. That is how much GUNS N’ ROSES income an accountant for the guitarist’s ex-wife, Perla Ferrar , claims is missing from the financial reports he…",
+   "image": ""
+  },
+  {
+   "id": "blabbermouth-27-1798554699000",
+   "title": "Former BOLT THROWER Frontman KARL WILLETTS Blasts JAMES HETFIELD Over Apolitical Stance: 'He Can F*** Himself'",
+   "url": "https://blabbermouth.net/news/former-bolt-thrower-frontman-karl-willetts-blasts-james-hetfield-over-apolitical-stance-he-can-f-himself",
+   "date": "2026-12-29T14:31:39.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "Former BOLT THROWER and current MEMORIAM vocalist Karl Willetts has taken aim at METALLICA frontman James Hetfield over Hetfield's refusal to discuss politics or take sides onstage, arguing that extreme wealth has…",
+   "image": "https://assets.blabbermouth.net/media/karlwillettsjameshetfielddec2026_420x237.jpg"
+  },
+  {
+   "id": "angrymetalguy-28-1798551266000",
+   "title": "Thus Spoke and Alekhine’s Gun’s Top Ten(ish) of 2026",
+   "url": "https://www.angrymetalguy.com/thus-spoke-and-alekhine-guns-top-tenish-of-2026/",
+   "date": "2026-12-29T13:34:26.000Z",
+   "source": "angrymetalguy",
+   "sourceName": "Angry Metal Guy",
+   "region": "americas",
+   "category": "review",
+   "excerpt": "Thus Spoke Five years. I’d hardly call myself a veteran writer here, but it’s apparently been half a decade since my first review 1 I guess the scales are starting to tip. And with many of the longer-standing writers on…",
+   "image": "https://www.angrymetalguy.com/wp-content/uploads/2024/12/ThusSpoke_Duck_01-350x350.jpg"
+  },
+  {
+   "id": "blabbermouth-29-1798551260000",
+   "title": "SKINLAB Frontman STEEV ESQUIVEL Launches OCEANS OF OBLIVION Solo Project With Debut Single 'Die For You'",
+   "url": "https://blabbermouth.net/news/skinlab-frontman-steev-esquivel-launches-oceans-of-oblivion-solo-project-with-debut-single-die-for-you",
+   "date": "2026-12-29T13:34:20.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "release",
+   "excerpt": "SKINLAB frontman Steev Esquivel has launched his solo project OCEANS OF OBLIVION with the release of its debut single, \"Die For You\". The track marks the inaugural release from Darkstream Records, a newly established…",
+   "image": "https://assets.blabbermouth.net/media/steevesquiveldec2026_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-30-1798548342000",
+   "title": "FU MANCHU Starts Work On New Studio Album, Hopes For Summer 2027 Release",
+   "url": "https://blabbermouth.net/news/fu-manchu-starts-work-on-new-studio-album-hopes-for-summer-2027-release",
+   "date": "2026-12-29T12:45:42.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "release",
+   "excerpt": "Groundbreaking pioneers of SoCal desert rock FU MANCHU have announced that they have started work on a new studio album. The upcoming effort will be the follow-up to their 14th studio album, \"The Return Of Tomorrow\",…",
+   "image": "https://assets.blabbermouth.net/media/fumanchupress_thomcooper_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-31-1798546801000",
+   "title": "POPPY Says Historic GRAMMY Nomination For 'End Of You' With AMY LEE And COURTNEY LAPLANTE 'Feels Like A Significant Moment For The Genre'",
+   "url": "https://blabbermouth.net/news/poppy-says-historic-grammy-nomination-for-end-of-you-with-amy-lee-and-courtney-laplante-feels-like-a-significant-moment-for-the-genre",
+   "date": "2026-12-29T12:20:01.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "interview",
+   "excerpt": "Poppy has reflected on the historic Grammy nomination for \"End Of You\", her collaborative single with EVANESCENCE frontwoman Amy Lee and SPIRITBOX vocalist Courtney LaPlante. Nominated in November for \"Best Metal…",
+   "image": "https://assets.blabbermouth.net/media/poppyamyleecourtneylaplantedec2026_420x237.jpg"
+  },
+  {
+   "id": "blabbermouth-32-1798545466000",
+   "title": "DARKEST HOUR Members Are Some Of American Metal's True Iron Men",
+   "url": "https://blabbermouth.net/features/darkest-hour-members-are-some-of-american-metals-true-iron-men",
+   "date": "2026-12-29T11:57:46.000Z",
+   "source": "blabbermouth",
+   "sourceName": "Blabbermouth",
+   "region": "americas",
+   "category": "news",
+   "excerpt": "By David E. Gehlke DARKEST HOUR's ability to straddle the metalcore and melodic death metal line has served them well over their 31 years. Originally formed in Washington, D.C., as a hardcore-hugging troupe, they were…",
+   "image": "https://assets.blabbermouth.net/media/darkesthourbandsept2026_638.jpg"
+  },
+  {
+   "id": "metalwani-33-1798527339000",
+   "title": "POISON’s Rikki Rockett Has a Blunt Message for Musicians: \"Learn to Play Your F*cking Instruments!\"",
+   "url": "https://metalwani.com/2026/12/rikki-rockett-ai-rant-musicians.html",
+   "date": "2026-12-29T06:55:39.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "news",
+   "excerpt": "The Rikki Rockett AI rant is here, and it is not polite. The POISON drummer used a long year-end post on Facebook on December 28 to attack fake music, lazy playing and online cruelty, and admitted that he is questioning…",
+   "image": ""
+  },
+  {
+   "id": "metalwani-34-1798527315000",
+   "title": "JOURNEY Are Using ChatGPT to Make Band Decisions \"Without a Lawyer,\" Says Jonathan Cain",
+   "url": "https://metalwani.com/2026/12/journey-chatgpt-jonathan-cain-lawyer.html",
+   "date": "2026-12-29T06:55:15.000Z",
+   "source": "metalwani",
+   "sourceName": "Metal Wani",
+   "region": "asia",
+   "category": "interview",
+   "excerpt": "After years of lawsuits, JOURNEY have found an unlikely new adviser. The JOURNEY ChatGPT revelation comes from keyboardist Jonathan Cain , who says the AI tool has been helping the band make business decisions without a…",
+   "image": ""
+  },
+  {
+   "id": "blabbermouth-35-1798493258000",
    "title": "CREED's MARK TREMONTI And SCOTT PHILLIPS Talk 2027 'The ONE Tour', Songwriting Process And Reaching New Generation Of Fans",
    "url": "https://blabbermouth.net/news/creeds-mark-tremonti-and-scott-phillips-talk-2027-the-one-tour-songwriting-process-and-reaching-new-generation-of-fans",
    "date": "2026-12-28T21:27:38.000Z",
@@ -100,7 +520,7 @@
    "image": "https://assets.blabbermouth.net/media/creedlivedec2026_420x237.jpg"
   },
   {
-   "id": "blabbermouth-1-1798490564000",
+   "id": "blabbermouth-36-1798490564000",
    "title": "JOURNEY's JONATHAN CAIN On Abandoning Retirement Plans After 'Final Frontier' Tour: 'The Fans Just Won My Heart'",
    "url": "https://blabbermouth.net/news/journeys-jonathan-cain-on-abandoning-retirement-plans-after-final-frontier-tour-the-fans-just-won-my-heart",
    "date": "2026-12-28T20:42:44.000Z",
@@ -112,7 +532,7 @@
    "image": "https://assets.blabbermouth.net/media/jonathancaindec2026vid_420x237.jpg"
   },
   {
-   "id": "blabbermouth-2-1798488698000",
+   "id": "blabbermouth-37-1798488698000",
    "title": "LEE AARON Targets 2028 Completion For Upcoming Autobiography: 'I Got 21 Chapters Done'",
    "url": "https://blabbermouth.net/news/lee-aaron-targets-2028-completion-for-upcoming-autobiography-i-got-21-chapters-done",
    "date": "2026-12-28T20:11:38.000Z",
@@ -124,7 +544,7 @@
    "image": "https://assets.blabbermouth.net/media/leeaarondec2026_420x237.jpg"
   },
   {
-   "id": "metalstorm-3-1798488122000",
+   "id": "metalstorm-38-1798488122000",
    "title": "Unleashed - Working On New Material",
    "url": "https://metalstorm.net/events/news_comments.php?news_id=65020",
    "date": "2026-12-28T20:02:02.000Z",
@@ -136,7 +556,7 @@
    "image": ""
   },
   {
-   "id": "blabbermouth-4-1798486549000",
+   "id": "blabbermouth-39-1798486549000",
    "title": "VIXEN's BRITT LIGHTNING And SiriusXM's TOMMY LONDON Talk Formation Of THE JETSETTERS, Recent Singles And Spring 2027 Debut Album",
    "url": "https://blabbermouth.net/news/vixens-britt-lightning-and-siriusxms-tommy-london-talk-formation-of-the-jetsetters-recent-singles-and-spring-2027-debut-album",
    "date": "2026-12-28T19:35:49.000Z",
@@ -148,7 +568,7 @@
    "image": "https://assets.blabbermouth.net/media/thejetsettersdec2026_420x237.jpg"
   },
   {
-   "id": "blabbermouth-5-1798485408000",
+   "id": "blabbermouth-40-1798485408000",
    "title": "Former BLACK SABBATH Bassist DAVE 'THE BEAST' SPITZ Launches Private In-Home Bass Lessons Across Southeast Florida",
    "url": "https://blabbermouth.net/news/former-black-sabbath-bassist-dave-the-beast-spitz-launches-private-in-home-bass-lessons-across-southeast-florida",
    "date": "2026-12-28T19:16:48.000Z",
@@ -160,7 +580,7 @@
    "image": "https://assets.blabbermouth.net/media/davespitzpressdec2026_420x237.jpg"
   },
   {
-   "id": "blabbermouth-6-1798483795000",
+   "id": "blabbermouth-41-1798483795000",
    "title": "BIOHAZARD's EVAN SEINFELD Announces Self-Development Book 'I Am A Man', Details 2027 Launch Of Solo Project SHED MY SKIN",
    "url": "https://blabbermouth.net/news/biohazards-evan-seinfeld-announces-self-development-book-i-am-a-man-details-2027-launch-of-solo-project-shed-my-skin",
    "date": "2026-12-28T18:49:55.000Z",
@@ -172,7 +592,7 @@
    "image": "https://assets.blabbermouth.net/media/evanseinfeldbeachdec2026_420x237.jpg"
   },
   {
-   "id": "angrymetalguy-7-1798482451000",
+   "id": "angrymetalguy-42-1798482451000",
    "title": "ClarkKent and Killjoy’s Top Ten(ish) of 2026",
    "url": "https://www.angrymetalguy.com/clarkkent-and-killjoys-top-tenish-of-2026/",
    "date": "2026-12-28T18:27:31.000Z",
@@ -184,7 +604,7 @@
    "image": "https://www.angrymetalguy.com/wp-content/uploads/2025/12/Clark-Kent-avatar-for-lists-350x350.jpg"
   },
   {
-   "id": "metalinjection-8-1798480845000",
+   "id": "metalinjection-43-1798480845000",
    "title": "Mark Morton Celebrates 8 Years of Sobriety: “Ask For Help. You’re Worth It.”",
    "url": "https://metalinjection.net/news/mark-morton-celebrates-8-years-of-sobriety-ask-for-help-youre-worth-it",
    "date": "2026-12-28T18:00:45.000Z",
@@ -196,7 +616,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2024/11/MarkMortonCloseUp-1024x576.jpg"
   },
   {
-   "id": "blabbermouth-9-1798480529000",
+   "id": "blabbermouth-44-1798480529000",
    "title": "POISON's RIKKI ROCKETT Slams Social Media Negativity And A.I.-Generated Content: 'Let's Get Back To Real Music, Real Pictures And Real Conversations'",
    "url": "https://blabbermouth.net/news/poisons-rikki-rockett-slams-social-media-negativity-and-a-i-generated-content-lets-get-back-to-real-music-real-pictures-and-real-conversations",
    "date": "2026-12-28T17:55:29.000Z",
@@ -208,7 +628,7 @@
    "image": "https://assets.blabbermouth.net/media/rikkirockettdec2026_420x237.jpg"
   },
   {
-   "id": "metalde-10-1798479710000",
+   "id": "metalde-45-1798479710000",
    "title": "[Interview] Knife im Interview zu „Into Your Nightmare“",
    "url": "https://www.metal.de/interviews/knife-im-interview-zu-into-your-nightmare-646739/",
    "date": "2026-12-28T17:41:50.000Z",
@@ -220,7 +640,7 @@
    "image": "https://www.metal.de/images/2024/07/17/rockharz-2024-knife-09418-450x300.jpg"
   },
   {
-   "id": "metalde-11-1798479590000",
+   "id": "metalde-46-1798479590000",
    "title": "[Review] Ulver – Neverland II",
    "url": "https://www.metal.de/reviews/ulver-neverland-ii-646737/",
    "date": "2026-12-28T17:39:50.000Z",
@@ -232,7 +652,7 @@
    "image": "https://www.metal.de/images/2026/12/28/ulver-neverland-II-cover-450x300.jpg"
   },
   {
-   "id": "metalwani-12-1798478887000",
+   "id": "metalwani-47-1798478887000",
    "title": "Ozzy Osbourne’s Company Doubles to £13 Million as Sharon Seeks to Remove Executor of His Will",
    "url": "https://metalwani.com/2026/12/ozzy-osbourne-company-monowise-doubles.html",
    "date": "2026-12-28T17:28:07.000Z",
@@ -244,31 +664,7 @@
    "image": ""
   },
   {
-   "id": "metalwani-13-1798478868000",
-   "title": "Gene Simmons’ Son Nick Admits He Has \"Ignored\" All of His Dad’s Musical Advice",
-   "url": "https://metalwani.com/2026/12/gene-simmons-son-ignored-advice.html",
-   "date": "2026-12-28T17:27:48.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "news",
-   "excerpt": "Gene Simmons has never been short of opinions about the music business. Gene Simmons’ son Nick Simmons knows that better than most, and he admits that he has “ignored” all of his father’s musical advice when it comes to…",
-   "image": ""
-  },
-  {
-   "id": "metalwani-14-1798478861000",
-   "title": "Deen Castronovo on Steve Perry Returning to JOURNEY in Unearthed Interview: \"They’re Done\"",
-   "url": "https://metalwani.com/2026/12/deen-castronovo-interview-steve-perry-journey.html",
-   "date": "2026-12-28T17:27:41.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "interview",
-   "excerpt": "A lost Deen Castronovo interview has come to light two weeks after his death, and it finds the late JOURNEY drummer tackling the question fans never stop asking. Would Steve Perry ever come back? Castronovo started with…",
-   "image": ""
-  },
-  {
-   "id": "metalde-15-1798475502000",
+   "id": "metalde-48-1798475502000",
    "title": "[Review] Tempest – The Great Filter",
    "url": "https://www.metal.de/reviews/tempest-the-great-filter-646735/",
    "date": "2026-12-28T16:31:42.000Z",
@@ -280,7 +676,7 @@
    "image": "https://www.metal.de/images/2026/12/28/tempest-the-great-filter-450x300.jpg"
   },
   {
-   "id": "blabbermouth-16-1798475288000",
+   "id": "blabbermouth-49-1798475288000",
    "title": "THE TRACY G GROUP Releases Cover Of DIO's 'Evilution'",
    "url": "https://blabbermouth.net/news/the-tracy-g-group-releases-cover-of-dios-evilution",
    "date": "2026-12-28T16:28:08.000Z",
@@ -292,7 +688,7 @@
    "image": "https://assets.blabbermouth.net/media/tracyggroupdec2026_420x237.jpg"
   },
   {
-   "id": "blabbermouth-17-1798472697000",
+   "id": "blabbermouth-50-1798472697000",
    "title": "WHIPLASH's TONY PORTARO On Producing 'Roar' Himself: 'I Had Complete Control Of Every Note'",
    "url": "https://blabbermouth.net/news/whiplashs-tony-portaro-on-producing-roar-himself-i-had-complete-control-of-every-note",
    "date": "2026-12-28T15:44:57.000Z",
@@ -304,7 +700,7 @@
    "image": "https://assets.blabbermouth.net/media/whiplashaug2026_420x237.jpg"
   },
   {
-   "id": "metalde-18-1798470943000",
+   "id": "metalde-51-1798470943000",
    "title": "[Review] Trivium – Crown In The Grave",
    "url": "https://www.metal.de/reviews/trivium-crown-in-the-grave-646726/",
    "date": "2026-12-28T15:15:43.000Z",
@@ -316,7 +712,7 @@
    "image": "https://www.metal.de/images/2026/12/28/trivium-crown-in-the-grave-450x300.jpg"
   },
   {
-   "id": "metalde-19-1798470230000",
+   "id": "metalde-52-1798470230000",
    "title": "[News] CARTHUS melden sich mit neuer Single „Exegesis“ zurück",
    "url": "https://www.metal.de/news/carthus-melden-sich-mit-neuer-single-exegesis-zurueck-646732/",
    "date": "2026-12-28T15:03:50.000Z",
@@ -328,7 +724,7 @@
    "image": "https://www.metal.de/images/2026/12/28/carthus_bandfoto1-450x300.jpg"
   },
   {
-   "id": "blabbermouth-20-1798470115000",
+   "id": "blabbermouth-53-1798470115000",
    "title": "Ex-GHOST Member HENRIK PALM Brushes Off Comparisons To His Former Band On New Solo Album: 'It's A Case Of Guilty By Association'",
    "url": "https://blabbermouth.net/news/ex-ghost-member-henrik-palm-brushes-off-comparisons-to-his-former-band-on-new-solo-album-its-a-case-of-guilty-by-association",
    "date": "2026-12-28T15:01:55.000Z",
@@ -340,7 +736,7 @@
    "image": "https://assets.blabbermouth.net/media/henrikpalmveildec2026_420x237.jpg"
   },
   {
-   "id": "metalinjection-21-1798469444000",
+   "id": "metalinjection-54-1798469444000",
    "title": "Bleeding Through Are Writing and Recording Their 10th Album",
    "url": "https://metalinjection.net/news/bleeding-through-are-writing-and-recording-their-10th-album",
    "date": "2026-12-28T14:50:44.000Z",
@@ -352,7 +748,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/TOP-25-BEST-METAL-ALBUMS-OF-2025-32-1024x576.png"
   },
   {
-   "id": "metalde-22-1798468993000",
+   "id": "metalde-55-1798468993000",
    "title": "[News] GAZZOLEEN kündigen nach 25 Jahren zweites Album an",
    "url": "https://www.metal.de/news/gazzoleen-kuendigen-nach-25-jahren-zweites-album-an-646724/",
    "date": "2026-12-28T14:43:13.000Z",
@@ -364,7 +760,7 @@
    "image": "https://www.metal.de/images/2026/12/28/Gazzoleen1-450x300.jpg"
   },
   {
-   "id": "blabbermouth-23-1798468376000",
+   "id": "blabbermouth-56-1798468376000",
    "title": "DANGEROUS TOYS Singer JASON MCMASTER Reflects On 'Role Reversal' With PANTERA And Turning Down Chance To Audition",
    "url": "https://blabbermouth.net/news/dangerous-toys-singer-jason-mcmaster-reflects-on-role-reversal-with-pantera-and-turning-down-chance-to-audition",
    "date": "2026-12-28T14:32:56.000Z",
@@ -376,7 +772,7 @@
    "image": "https://assets.blabbermouth.net/media/jasonmcmasterwireddec2026_420x237.jpg"
   },
   {
-   "id": "invisibleoranges-24-1798468320000",
+   "id": "invisibleoranges-57-1798468320000",
    "title": "Outre-Tomb Deliver A Late Holiday Gift with “Orbe Noir” (Track Premiere)",
    "url": "https://www.invisibleoranges.com/a-late-holiday-gift-from-outre-tomb-orbe-noir-track-premiere/",
    "date": "2026-12-28T14:32:00.000Z",
@@ -388,7 +784,19 @@
    "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/12/27/Outre-Tomb-Fleau-des-Ames.jpg"
   },
   {
-   "id": "metalde-25-1798467160000",
+   "id": "metalexpress-58-1798467405000",
+   "title": "SAKURA, SAYAKA, NAGI, & JUNNA (HAGANE): “We Are Truly Honored To Be Releasing Our Work Internationally”",
+   "url": "https://www.metalexpressradio.com/2026/12/28/sakura-sayaka-nagi-junna-hagane-we-are-truly-honored-to-be-releasing-our-work-internationally/",
+   "date": "2026-12-28T14:16:45.000Z",
+   "source": "metalexpress",
+   "sourceName": "Metal Express Radio",
+   "region": "europe",
+   "category": "release",
+   "excerpt": "Japanese melodic power/speed metal band HAGANE is set to release the new album entitled Through The Night on January 15th via Napalm Records. Members of Hagane, Sakura (guitarist), Sayaka (drums), Nagi (vocals), and…",
+   "image": ""
+  },
+  {
+   "id": "metalde-59-1798467160000",
    "title": "[News] Wave-Gotik-Treffen 2027 bestätigt VARG und fünf weitere Bands",
    "url": "https://www.metal.de/news/wave-gotik-treffen-2027-varg-und-5-weitere-bands-646723/",
    "date": "2026-12-28T14:12:40.000Z",
@@ -400,7 +808,7 @@
    "image": "https://www.metal.de/images/2024/07/20/rockharz-2024-Varg-021-450x300.jpg"
   },
   {
-   "id": "blabbermouth-26-1798466561000",
+   "id": "blabbermouth-60-1798466561000",
    "title": "THE GEMS Vocalist GUERNICA MANCINI Opens Up About EMLEE JOHANSSON's Departure, Upcoming Studio Sessions And 2027 Plans",
    "url": "https://blabbermouth.net/news/the-gems-vocalist-guernica-mancini-opens-up-about-emlee-johanssons-departure-upcoming-studio-sessions-and-2027-plans",
    "date": "2026-12-28T14:02:41.000Z",
@@ -412,7 +820,7 @@
    "image": "https://assets.blabbermouth.net/media/thegemsnewlineupdec2026_420x237.jpg"
   },
   {
-   "id": "blabbermouth-27-1798464238000",
+   "id": "blabbermouth-61-1798464238000",
    "title": "REPENTANCE Singer ADAM GILLEY Remembers Late Bandmate SHAUN GLASS, Details Chicago Benefit Show",
    "url": "https://blabbermouth.net/news/repentance-singer-adam-gilley-remembers-late-bandmate-shaun-glass-details-chicago-benefit-show",
    "date": "2026-12-28T13:23:58.000Z",
@@ -424,7 +832,7 @@
    "image": "https://assets.blabbermouth.net/media/repentancemay2026_420x237.jpg"
   },
   {
-   "id": "angrymetalguy-28-1798463209000",
+   "id": "angrymetalguy-62-1798463209000",
    "title": "Owlswald and Spicie Forrest’s Top Ten(ish) of 2026",
    "url": "https://www.angrymetalguy.com/owlswald-and-spicie-forrests-top-tenish-of-2026/",
    "date": "2026-12-28T13:06:49.000Z",
@@ -436,7 +844,7 @@
    "image": "https://www.angrymetalguy.com/wp-content/uploads/2025/12/Owlswald-Avatar-for-Lists.jpg"
   },
   {
-   "id": "blabbermouth-29-1798462602000",
+   "id": "blabbermouth-63-1798462602000",
    "title": "DORO PESCH Opens Up About Animal Rights, Going Vegan And Thai Boxing Training: 'I Feel Healthier Than Ever'",
    "url": "https://blabbermouth.net/news/doro-pesch-opens-up-about-animal-rights-going-vegan-and-thai-boxing-training-i-feel-healthier-than-ever",
    "date": "2026-12-28T12:56:42.000Z",
@@ -448,43 +856,7 @@
    "image": "https://assets.blabbermouth.net/media/doropeschnov2026_420x237.jpg"
   },
   {
-   "id": "metalwani-30-1798462395000",
-   "title": "Founding ALICE COOPER Guitarist Michael Bruce on Firing Bob Ezrin: “We’re Not PROCOL HARUM”",
-   "url": "https://metalwani.com/2026/12/michael-bruce-bob-ezrin-fired.html",
-   "date": "2026-12-28T12:53:15.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "news",
-   "excerpt": "The Michael Bruce Bob Ezrin partnership gave rock some of its best-loved records, but it was almost over before it had properly started. Michael Bruce , founding guitarist of the original ALICE COOPER band, says he…",
-   "image": ""
-  },
-  {
-   "id": "metalwani-31-1798462376000",
-   "title": "Michael Sweet, Jamey Jasta and Alex Skolnick Defend Zakk Wylde After National Anthem Criticism",
-   "url": "https://metalwani.com/2026/12/zakk-wylde-anthem-support-metal-musicians.html",
-   "date": "2026-12-28T12:52:56.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "news",
-   "excerpt": "The Zakk Wylde anthem support has come from some familiar names in metal. After fans on social media criticised his wordless, heavily distorted “The Star-Spangled Banner” at the Seattle Seahawks’ Christmas Day game,…",
-   "image": ""
-  },
-  {
-   "id": "metalwani-32-1798462309000",
-   "title": "Dan Lilker on His 1984 ANTHRAX Firing: Singer Neil Turbin \"Didn’t Want Me in the Band Anymore\"",
-   "url": "https://metalwani.com/2026/12/dan-lilker-anthrax-firing-neil-turbin.html",
-   "date": "2026-12-28T12:51:49.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "news",
-   "excerpt": "The Dan Lilker ANTHRAX firing is one of the oldest arguments in thrash metal, and the man at the center of it has now given his side again. Dan Lilker , who co-founded ANTHRAX and played bass on their debut album, says…",
-   "image": ""
-  },
-  {
-   "id": "blabbermouth-33-1798460994000",
+   "id": "blabbermouth-64-1798460994000",
    "title": "See Pro-Shot Video Of SAMMY HAGAR And MICHAEL ANTHONY Performing 'There's Only One Way To Rock' At EDDIE TRUNK's 40th-Anniversary Party",
    "url": "https://blabbermouth.net/news/see-pro-shot-video-of-sammy-hagar-and-michael-anthony-performing-theres-only-one-way-to-rock-at-eddie-trunks-40th-anniversary-party",
    "date": "2026-12-28T12:29:54.000Z",
@@ -496,91 +868,7 @@
    "image": "https://assets.blabbermouth.net/media/sammyhagartrunkprodec2026_420x237.jpg"
   },
   {
-   "id": "blabbermouth-34-1798459686000",
-   "title": "THUNDERMOTHER's FILIPPA NÄSSIL Responds To Critics Of Band's Lineup Changes: 'I Have One Life; I Don't Want To Spend It In Misery'",
-   "url": "https://blabbermouth.net/news/thundermothers-filippa-nassil-responds-to-critics-of-bands-lineup-changes-i-have-one-life-i-dont-want-to-spend-it-in-misery",
-   "date": "2026-12-28T12:08:06.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "lineup",
-   "excerpt": "THUNDERMOTHER founder and guitarist Filippa Nässil has pushed back against critics who take issue with the Swedish hard rock band's past lineup changes, insisting that listeners should judge the group by its music while…",
-   "image": "https://assets.blabbermouth.net/media/thundermothersept2026_420x237.jpg"
-  },
-  {
-   "id": "metalwani-35-1798446772000",
-   "title": "John Petrucci on DREAM THEATER vs. Grunge: Our Songs \"Completely Stuck Out Like a Sore Thumb\"",
-   "url": "https://metalwani.com/2026/12/dream-theater-grunge-petrucci-sore-thumb.html",
-   "date": "2026-12-28T08:32:52.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "release",
-   "excerpt": "John Petrucci has looked back on the DREAM THEATER grunge dilemma of the early 1990s, when his band finally found success just as rock was heading the other way. Speaking to Loudwire in a new video interview , the…",
-   "image": ""
-  },
-  {
-   "id": "metalwani-36-1798446766000",
-   "title": "Geezer Butler on JETHRO TULL Poaching BLACK SABBATH’s Tony Iommi: \"Suddenly There Was No Band\"",
-   "url": "https://metalwani.com/2026/12/tony-iommi-jethro-tull-geezer-butler.html",
-   "date": "2026-12-28T08:32:46.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "news",
-   "excerpt": "The Tony Iommi JETHRO TULL move of 1968 came close to ending BLACK SABBATH before the band even had its name. In a new documentary, bassist Geezer Butler remembers the night he watched another group take his guitarist,…",
-   "image": ""
-  },
-  {
-   "id": "metalwani-37-1798446654000",
-   "title": "Former GUNS N’ ROSES Guitarist Gilby Clarke on Squeaky-Clean New Bands: \"Rock and Roll Is Dirty, Man\"",
-   "url": "https://metalwani.com/2026/12/gilby-clarke-interview-rock-dirty.html",
-   "date": "2026-12-28T08:30:54.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "interview",
-   "excerpt": "Spotless shirts and gleaming guitars do not impress Gilby Clarke . In a new Gilby Clarke interview with Australia’s HEAVY magazine, the former GUNS N’ ROSES guitarist said rock should be “a little reckless”. He also…",
-   "image": ""
-  },
-  {
-   "id": "metalwani-38-1798446497000",
-   "title": "Alice Cooper’s Manager Feared Christianity Would Finish Him: \"Kids Are Going to Hate You for That\"",
-   "url": "https://metalwani.com/2026/12/alice-cooper-bbc-interview-manager-warning.html",
-   "date": "2026-12-28T08:28:17.000Z",
-   "source": "metalwani",
-   "sourceName": "Metal Wani",
-   "region": "asia",
-   "category": "interview",
-   "excerpt": "Alice Cooper had just told his manager that he was now a Christian. The reply was not encouraging. In a new Alice Cooper BBC interview, the shock rocker says Shep Gordon was convinced the news would finish him with his…",
-   "image": ""
-  },
-  {
-   "id": "blabbermouth-39-1798440096000",
-   "title": "CATEGORY 7 Guitarist MIKE ORLANDO Says Band Is Done Writing Second Album, Eyes Late 2027 Release",
-   "url": "https://blabbermouth.net/news/category-7-guitarist-mike-orlando-says-band-is-done-writing-second-album-eyes-late-2027-release",
-   "date": "2026-12-28T06:41:36.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "release",
-   "excerpt": "CATEGORY 7 guitarist Mike Orlando (ADRENALINE MOB, SONIC UNIVERSE and NOTURNALL) has revealed that the heavy metal supergroup is already halfway through recording its second studio album and hopes to release the…",
-   "image": "https://assets.blabbermouth.net/media/category7oct2024_420x237.jpg"
-  },
-  {
-   "id": "blabbermouth-40-1798438766000",
-   "title": "CORROSION OF CONFORMITY's PEPPER KEENAN On Late Drummer REED MULLIN's Legacy: 'He's With Us All The Time; He Was The O.G.'",
-   "url": "https://blabbermouth.net/news/corrosion-of-conformitys-pepper-keenan-on-late-drummer-reed-mullins-legacy-hes-with-us-all-the-time-he-was-the-o-g",
-   "date": "2026-12-28T06:19:26.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "CORROSION OF CONFORMITY frontman and guitarist Pepper Keenan has paid tribute to late co-founding drummer Reed Mullin, crediting his longtime bandmate as a true pioneer of crossover metal drumming whose presence still…",
-   "image": "https://assets.blabbermouth.net/media/pepperkeenandec2026_420x237.jpg"
-  },
-  {
-   "id": "invisibleoranges-41-1798407806000",
+   "id": "invisibleoranges-65-1798407806000",
    "title": "Colin Dempsey’s Top Albums of 2026",
    "url": "https://www.invisibleoranges.com/colin-dempseys-top-albums-of-2026/",
    "date": "2026-12-27T21:43:26.000Z",
@@ -592,43 +880,7 @@
    "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/08/17/Ysbrydnos-Welsh-Mythical-Darkness-cover.jpg"
   },
   {
-   "id": "blabbermouth-42-1798406157000",
-   "title": "MOONSPELL's FERNANDO RIBEIRO Says Next Album 'Will Definitely Not Take Five Years' To Make",
-   "url": "https://blabbermouth.net/news/moonspells-fernando-ribeiro-says-next-album-will-definitely-not-take-five-years-to-make",
-   "date": "2026-12-27T21:15:57.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "interview",
-   "excerpt": "Portuguese dark metal pioneers MOONSPELL spent five years searching for creative direction after 2021's \"Hermitage\" before returning home to gothic metal on 2026's \"Far From God\" — a move frontman Fernando Ribeiro says…",
-   "image": "https://assets.blabbermouth.net/media/fernandoribeirodec2026_420x237.jpg"
-  },
-  {
-   "id": "blabbermouth-43-1798403402000",
-   "title": "Original Lineup Of Canadian Death/Thrash Pioneers SLAUGHTER Discusses 'Strappado' 40th-Anniversary Reunion Show And Future Plans",
-   "url": "https://blabbermouth.net/news/original-lineup-of-canadian-death-thrash-pioneers-slaughter-discusses-strappado-40th-anniversary-reunion-show-and-future-plans",
-   "date": "2026-12-27T20:30:02.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "tour",
-   "excerpt": "The original lineup of Scarborough, Ontario, Canada's death/thrash/crossover pioneers SLAUGHTER — drummer Ron Sumners, bassist/vocalist Terry Sadler and guitarist/vocalist Dave Hewson — has opened up about its upcoming…",
-   "image": "https://assets.blabbermouth.net/media/slaughtercanadadec2026_420x237.jpg"
-  },
-  {
-   "id": "blabbermouth-44-1798402440000",
-   "title": "HATEBREED's MATT BYRNE On Making 'Fatal Paradox' And Working With Producer ZEUSS: 'He's Like The Sixth Member Of The Band'",
-   "url": "https://blabbermouth.net/news/hatebreeds-matt-byrne-on-making-fatal-paradox-and-working-with-producer-zeuss-hes-like-the-sixth-member-of-the-band",
-   "date": "2026-12-27T20:14:00.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "HATEBREED drummer Matt Byrne has opened up about the unhurried, pressure-free making of the band's ninth studio album, \"Fatal Paradox\", crediting longtime collaborator Chris \"Zeuss\" Harris with once again capturing the…",
-   "image": "https://assets.blabbermouth.net/media/hatebreedjuly2026_420x237.jpg"
-  },
-  {
-   "id": "angrymetalguy-45-1798397645000",
+   "id": "angrymetalguy-66-1798397645000",
    "title": "Grin Reaper and Andy-War-Hall’s Top Ten(ish) of 2026",
    "url": "https://www.angrymetalguy.com/grin-reaper-and-andy-war-halls-top-tenish-of-2026/",
    "date": "2026-12-27T18:54:05.000Z",
@@ -640,55 +892,7 @@
    "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/Grin-Reaper-Avatar-2026-350x350.png"
   },
   {
-   "id": "blabbermouth-46-1798394995000",
-   "title": "SKILLET's JOHN COOPER Reflects On Pushback From Both Secular Rock World And Christian Community: 'There Were A Million Roadblocks'",
-   "url": "https://blabbermouth.net/news/skillets-john-cooper-reflects-on-pushback-from-both-secular-rock-world-and-christian-community-there-were-a-million-roadblocks",
-   "date": "2026-12-27T18:09:55.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "SKILLET frontman John Cooper has opened up about navigating decades of pushback from both the mainstream rock industry and parts of the Christian community, recalling major-label rejections, rock radio resistance and…",
-   "image": "https://assets.blabbermouth.net/media/johncooperdec2026new_420x237.jpg"
-  },
-  {
-   "id": "blabbermouth-47-1798388421000",
-   "title": "Founding ALICE COOPER Guitarist MICHAEL BRUCE Recalls Firing Producer BOB EZRIN During 'Love It To Death' Pre-Production",
-   "url": "https://blabbermouth.net/news/founding-alice-cooper-guitarist-michael-bruce-recalls-firing-producer-bob-ezrin-during-love-it-to-death-pre-production",
-   "date": "2026-12-27T16:20:21.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "Founding ALICE COOPER rhythm guitarist, keyboardist and principal songwriter Michael Bruce has opened up about shaping the group's early catalog, clashing with producer Bob Ezrin during the making of 1971's \"Love It To…",
-   "image": "https://assets.blabbermouth.net/media/michaelbrucedec2026int_420x237.jpg"
-  },
-  {
-   "id": "blabbermouth-48-1798384631000",
-   "title": "STEVE VAI Shares Advice For Aspiring Musicians And Explains 'The Art Of Delegating': 'When You're Overwhelmed, You're In Fear'",
-   "url": "https://blabbermouth.net/news/steve-vai-shares-advice-for-aspiring-musicians-and-explains-the-art-of-delegating-when-youre-overwhelmed-youre-in-fear",
-   "date": "2026-12-27T15:17:11.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "interview",
-   "excerpt": "Three-time Grammy Award-winning guitar virtuoso Steve Vai has shared candid advice for aspiring musicians in the inaugural episode of the NOR.BE Collective interview series, demystifying the creative process, breaking…",
-   "image": "https://assets.blabbermouth.net/media/stevevaidec2026vid_420x237.jpg"
-  },
-  {
-   "id": "blabbermouth-49-1798382688000",
-   "title": "Former DEEP PURPLE Guitarist STEVE MORSE Names 'Purpendicular' As His Favorite Band Album: 'Nobody Had Any Walls Up'",
-   "url": "https://blabbermouth.net/news/former-deep-purple-guitarist-steve-morse-names-purpendicular-as-his-favorite-band-album-nobody-had-any-walls-up",
-   "date": "2026-12-27T14:44:48.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "interview",
-   "excerpt": "Former DEEP PURPLE guitarist Steve Morse has looked back on his 28-year run with the British hard rock legends in the fourth and final installment of his interview with The Weekly Show With David J. Maloney, naming…",
-   "image": "https://assets.blabbermouth.net/media/stevemorsedec2026vid_420x237.jpg"
-  },
-  {
-   "id": "metalinjection-50-1798382302000",
+   "id": "metalinjection-67-1798382302000",
    "title": "August Burns Red's Jake Luhrs Blasts Satanic Bands: If You Claim Satan, You're Saying the Epstein List Is \"Acceptable\"",
    "url": "https://metalinjection.net/news/jake-luhrs-august-burns-red-satanic-bands-epstein-list",
    "date": "2026-12-27T14:38:22.000Z",
@@ -700,7 +904,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/11/August-Burns-Red-1-1024x576.jpg"
   },
   {
-   "id": "metalde-51-1798381389000",
+   "id": "metalde-68-1798381389000",
    "title": "[Review] Aether Realm – Season Of Bloodshed",
    "url": "https://www.metal.de/reviews/aether-realm-season-of-bloodshed-646620/",
    "date": "2026-12-27T14:23:09.000Z",
@@ -712,7 +916,7 @@
    "image": "https://www.metal.de/images/2026/12/27/aether-realm-season-of-bloodshed-450x300.jpg"
   },
   {
-   "id": "angrymetalguy-52-1798380438000",
+   "id": "angrymetalguy-69-1798380438000",
    "title": "Creeping Ivy and Lavender Larcenist’s Top Ten(ish) of 2026",
    "url": "https://www.angrymetalguy.com/creeping-ivy-and-lavendar-larcenists-top-tenish-of-2026/",
    "date": "2026-12-27T14:07:18.000Z",
@@ -724,31 +928,7 @@
    "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/11/Creeping-Ivy-avatar-for-lists-350x277.jpg"
   },
   {
-   "id": "blabbermouth-53-1798379464000",
-   "title": "LAMB OF GOD Guitarist MARK MORTON Celebrates Eight Years Of Sobriety, Encourages Anyone Struggling With Addiction To 'Ask For Help'",
-   "url": "https://blabbermouth.net/news/lamb-of-god-guitarist-mark-morton-celebrates-eight-years-of-sobriety-encourages-anyone-struggling-with-addiction-to-ask-for-help",
-   "date": "2026-12-27T13:51:04.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "LAMB OF GOD guitarist Mark Morton is celebrating eight years of sobriety. Earlier today (Sunday, December 27), the 54-year-old musician took to his social media to write: \"I woke up this morning to my 8 year anniversary…",
-   "image": "https://assets.blabbermouth.net/media/markmortonfeb2026new_420x237.jpg"
-  },
-  {
-   "id": "blabbermouth-54-1798378042000",
-   "title": "VENDED Members Discuss Working With Producer NICK RASKULINECZ On Second Album And Handling SLIPKNOT Comparisons",
-   "url": "https://blabbermouth.net/news/vended-members-discuss-working-with-producer-nick-raskulinecz-on-second-album-and-handling-slipknot-comparisons",
-   "date": "2026-12-27T13:27:22.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "Des Moines, Iowa metal band VENDED — featuring vocalist Griffin Taylor, drummer Simon Crahan, lead guitarist Cole Espeland, bassist Jeremiah Pugh and rhythm guitarist Jayden Scovel — has opened up about the making of…",
-   "image": "https://assets.blabbermouth.net/media/griffintaylordec2026live_420x237.jpg"
-  },
-  {
-   "id": "metalde-55-1798376810000",
+   "id": "metalde-70-1798376810000",
    "title": "[Review] Cisza – Untrodden Paths Of Satan",
    "url": "https://www.metal.de/reviews/cisza-untrodden-paths-of-satan-646617/",
    "date": "2026-12-27T13:06:50.000Z",
@@ -760,7 +940,7 @@
    "image": "https://www.metal.de/images/2026/12/27/cisza-untrodden-paths-of-satan-450x300.jpg"
   },
   {
-   "id": "metalinjection-56-1798376568000",
+   "id": "metalinjection-71-1798376568000",
    "title": "10 Metal Albums Inspired By True Crime",
    "url": "https://metalinjection.net/lists/10-metal-albums-inspired-by-true-crime",
    "date": "2026-12-27T13:02:48.000Z",
@@ -772,31 +952,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/TOP-25-BEST-METAL-ALBUMS-OF-2025-31-1024x576.png"
   },
   {
-   "id": "blabbermouth-57-1798375796000",
-   "title": "GRAHAM BONNET On Recording 'The Fifth Force Of Nature' With BRUCE DICKINSON: 'Belting It Out Together Was Something Very Special'",
-   "url": "https://blabbermouth.net/news/graham-bonnet-on-recording-the-fifth-force-of-nature-with-bruce-dickinson-belting-it-out-together-was-something-very-special",
-   "date": "2026-12-27T12:49:56.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "Legendary hard rock vocalist Graham Bonnet (RAINBOW, ALCATRAZZ and MICHAEL SCHENKER GROUP) has reflected with warmth and trademark dry humor on teaming up with IRON MAIDEN frontman Bruce Dickinson for \"The Fifth Force…",
-   "image": "https://assets.blabbermouth.net/media/bonnetdickinsonfifthbehinddec2026_420x237.jpg"
-  },
-  {
-   "id": "blabbermouth-58-1798373757000",
-   "title": "STONE SOUR Guitarist JOSH RAND's THE L.I.F.E. PROJECT Will Finally Release Long-Awaited New Album In 2027: 'It Was Worth The Wait'",
-   "url": "https://blabbermouth.net/news/stone-sour-guitarist-josh-rands-the-l-i-f-e-project-will-finally-release-long-awaited-new-album-in-2027-it-was-worth-the-wait",
-   "date": "2026-12-27T12:15:57.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "release",
-   "excerpt": "PARALANDRA and CASANDRA'S CROSSING vocalist Casandra Carson has confirmed that the long-gestating debut full-length album from THE L.I.F.E. PROJECT — her heavy rock and metal collaboration with STONE SOUR guitarist Josh…",
-   "image": "https://assets.blabbermouth.net/media/thelifeprojectapril2026_420x237.jpg"
-  },
-  {
-   "id": "metalde-59-1798354794000",
+   "id": "metalde-72-1798354794000",
    "title": "[Review] Callejon – Das Herz Ist Schwer",
    "url": "https://www.metal.de/reviews/callejon-das-herz-ist-schwer-646018/",
    "date": "2026-12-27T06:59:54.000Z",
@@ -808,7 +964,7 @@
    "image": "https://www.metal.de/images/2026/12/20/Callejon-Das-Herz-Ist-Schwer-Cover-Artwork-450x300.jpg"
   },
   {
-   "id": "metalde-60-1798324135000",
+   "id": "metalde-73-1798324135000",
    "title": "[Review] Hanabie. – Umami",
    "url": "https://www.metal.de/reviews/hanabie-umami-646615/",
    "date": "2026-12-26T22:28:55.000Z",
@@ -820,19 +976,7 @@
    "image": "https://www.metal.de/images/2026/12/26/cover-HANABIE.-UMAMI-450x300.jpg"
   },
   {
-   "id": "blabbermouth-61-1798321254000",
-   "title": "SWEET SAVAGE's RAY HALLER Recalls How METALLICA Discovered 'Killing Time' Through Bootleg Demos And Kept Belfast Pioneers Alive",
-   "url": "https://blabbermouth.net/news/sweet-savages-ray-haller-recalls-how-metallica-discovered-killing-time-through-bootleg-demos-and-kept-belfast-pioneers-alive",
-   "date": "2026-12-26T21:40:54.000Z",
-   "source": "blabbermouth",
-   "sourceName": "Blabbermouth",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "Bassist and vocalist Ray Haller of Belfast metal pioneers SWEET SAVAGE has revisited the unlikely story of how METALLICA discovered the band's early classic \"Killing Time\" — co-written by SWEET SAVAGE co-founder and…",
-   "image": "https://assets.blabbermouth.net/media/rayhallersweetsavagedec2026_420x237.jpg"
-  },
-  {
-   "id": "metalde-62-1798317012000",
+   "id": "metalde-74-1798317012000",
    "title": "[News] Theatre of Pain – kündigen neue EP „Everything Must Collapse“ an",
    "url": "https://www.metal.de/news/theatre-of-pain-kuendigen-neue-ep-everything-must-collapse-an-646611/",
    "date": "2026-12-26T20:30:12.000Z",
@@ -844,7 +988,7 @@
    "image": "https://www.metal.de/images/2026/12/26/TOP-03515-450x300.jpg"
   },
   {
-   "id": "metalde-63-1798315740000",
+   "id": "metalde-75-1798315740000",
    "title": "[News] Internationaler JUDO-Verband ernennt Zoltan Bathory zum JUDO-Botschafter",
    "url": "https://www.metal.de/news/internationaler-judo-verband-ernennt-zoltan-bathory-zum-judo-botschafter-646608/",
    "date": "2026-12-26T20:09:00.000Z",
@@ -856,7 +1000,7 @@
    "image": "https://www.metal.de/images/2026/12/26/Zoltan-Bathory-450x300.jpg"
   },
   {
-   "id": "metalde-64-1798313745000",
+   "id": "metalde-76-1798313745000",
    "title": "[News] Dreamshade – Neue Single zum 20-jährigen Band-Bestehen",
    "url": "https://www.metal.de/news/dreamshade-neue-single-zum-20-jaehrigen-band-bestehen-646605/",
    "date": "2026-12-26T19:35:45.000Z",
@@ -868,7 +1012,7 @@
    "image": "https://www.metal.de/images/2026/12/26/DMS_Stories_1_credit-Kyrhian-Balmelli-3-450x300.jpg"
   },
   {
-   "id": "metalinjection-65-1798305840000",
+   "id": "metalinjection-77-1798305840000",
    "title": "Metal Injection's New Year Clear-Out Is Live: 20% Off Records, CDs and Shirts",
    "url": "https://metalinjection.net/exclusive-2/metal-injections-new-year-clear-out-is-live-20-off-records-cds-and-shirts",
    "date": "2026-12-26T17:24:00.000Z",
@@ -880,7 +1024,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/new-year-clear-out-landscape-1280x720-1-1024x576.png"
   },
   {
-   "id": "metalinjection-66-1798305067000",
+   "id": "metalinjection-78-1798305067000",
    "title": "\"I Sold All My Guitars\": Reb Beach on How Beavis and Butt-Head Sank Winger",
    "url": "https://metalinjection.net/editorials/i-sold-all-my-guitars-reb-beach-on-how-beavis-and-butt-head-sank-winger",
    "date": "2026-12-26T17:11:07.000Z",
@@ -892,7 +1036,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/TOP-25-BEST-METAL-ALBUMS-OF-2025-30-1024x576.png"
   },
   {
-   "id": "metalinjection-67-1798295944000",
+   "id": "metalinjection-79-1798295944000",
    "title": "Watch Zakk Wylde Shred the National Anthem at NFL Rams Vs Seahawks Game",
    "url": "https://metalinjection.net/news/watch-zakk-wylde-shred-national-anthem-at-nfl-rams-vs-seahawks-game",
    "date": "2026-12-26T14:39:04.000Z",
@@ -904,7 +1048,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2024/11/Zakk-BLS-1024x576.jpg"
   },
   {
-   "id": "angrymetalguy-68-1798293222000",
+   "id": "angrymetalguy-80-1798293222000",
    "title": "New Trolls Same as the Olde Trolls: The AMG Staff Pick Their Top Ten(ish) of 2026",
    "url": "https://www.angrymetalguy.com/new-trolls-same-as-the-olde-trolls-the-amg-staff-list-pick-their-top-tenish-of-2026/",
    "date": "2026-12-26T13:53:42.000Z",
@@ -916,7 +1060,7 @@
    "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/AMG-Staff-2026-350x263.jpeg"
   },
   {
-   "id": "angrymetalguy-69-1798223165000",
+   "id": "angrymetalguy-81-1798223165000",
    "title": "AMG Goes Ranking — Black Sabbath, Vol. II",
    "url": "https://www.angrymetalguy.com/amg-goes-ranking-black-sabbath-vol-ii/",
    "date": "2026-12-25T18:26:05.000Z",
@@ -928,7 +1072,7 @@
    "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/Black-Sabbath-Rank-Cover-Vol-2-350x350.jpg"
   },
   {
-   "id": "metalinjection-70-1798216424000",
+   "id": "metalinjection-82-1798216424000",
    "title": "10 Metal Christmas Songs to Numb the Holiday Pain",
    "url": "https://metalinjection.net/lists/10-metal-christmas-songs-to-numb-the-holiday-pain",
    "date": "2026-12-25T16:33:44.000Z",
@@ -940,7 +1084,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/Silent-Night-Deadly-Night-website-1024x576.png"
   },
   {
-   "id": "metalde-71-1798206769000",
+   "id": "metalde-83-1798206769000",
    "title": "[Review] HumanKind – Perfect World",
    "url": "https://www.metal.de/reviews/humankind-perfect-world-646593/",
    "date": "2026-12-25T13:52:49.000Z",
@@ -952,7 +1096,7 @@
    "image": "https://www.metal.de/images/2026/12/25/Cover-HumanKind-Perfect-World-1--450x300.jpg"
   },
   {
-   "id": "angrymetalguy-72-1798206250000",
+   "id": "angrymetalguy-84-1798206250000",
    "title": "AMG Goes Ranking – Black Sabbath, Vol. I",
    "url": "https://www.angrymetalguy.com/amg-goes-ranking-black-sabbath-vol-i/",
    "date": "2026-12-25T13:44:10.000Z",
@@ -964,7 +1108,7 @@
    "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/Black-Sabbath-Rank-Cover-Vol-1-350x350.jpg"
   },
   {
-   "id": "angrymetalguy-73-1798142349000",
+   "id": "angrymetalguy-85-1798142349000",
    "title": "Pensées Nocturnes – Alignement Désastre Review",
    "url": "https://www.angrymetalguy.com/pensees-nocturnes-alignement-desastre-review/",
    "date": "2026-12-24T19:59:09.000Z",
@@ -976,7 +1120,7 @@
    "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/Pensees-Nocturnes-Alignement-Desastre-01-350x350.png"
   },
   {
-   "id": "metalinjection-74-1798137096000",
+   "id": "metalinjection-86-1798137096000",
    "title": "27 Songs Reportedly Cut From 'Grand Theft Auto VI' Metal Station, With Korn, Linkin Park + Prong Possibly in the Mix",
    "url": "https://metalinjection.net/news/gta-6-metal-station-cut-songs-korn-linkin-park",
    "date": "2026-12-24T18:31:36.000Z",
@@ -988,19 +1132,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/TOP-25-BEST-METAL-ALBUMS-OF-2025-29-1024x576.png"
   },
   {
-   "id": "angrymetalguy-75-1798133637000",
-   "title": "Kalandra – The Other Side [Things You Might Have Missed 2026]",
-   "url": "https://www.angrymetalguy.com/kalandra-the-other-side-things-you-might-have-missed-2026/",
-   "date": "2026-12-24T17:33:57.000Z",
-   "source": "angrymetalguy",
-   "sourceName": "Angry Metal Guy",
-   "region": "americas",
-   "category": "review",
-   "excerpt": "Kalandra ’s live show is the closest I’ve ever felt to being actively bewitched. Naturally, then, I was excited to pick up The Other Side for review. I listened to it. I wrote notes. But the songs slipped through my…",
-   "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/Kalandra-The-Other-Side-01-350x350.jpg"
-  },
-  {
-   "id": "metalinjection-76-1798128894000",
+   "id": "metalinjection-87-1798128894000",
    "title": "TesseracT Drummer Expects to Earn About $34 a Show on Upcoming US Tour",
    "url": "https://metalinjection.net/news/tesseract-drummer-expects-to-earn-about-34-a-show-on-upcoming-us-tour",
    "date": "2026-12-24T16:14:54.000Z",
@@ -1012,7 +1144,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/11/TesseracT-2026-1024x576.png"
   },
   {
-   "id": "invisibleoranges-77-1798126974000",
+   "id": "invisibleoranges-88-1798126974000",
    "title": "Rhys Brydon-Williams’ Top Albums of 2026",
    "url": "https://www.invisibleoranges.com/rhys-brydon-williams-top-albums-of-2026/",
    "date": "2026-12-24T15:42:54.000Z",
@@ -1024,7 +1156,7 @@
    "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/12/02/Barbarian-Reek-of-God.jpg"
   },
   {
-   "id": "invisibleoranges-78-1798126957000",
+   "id": "invisibleoranges-89-1798126957000",
    "title": "Kevin Zecchel’s Top Albums of 2026",
    "url": "https://www.invisibleoranges.com/kevin-zecchels-top-albums-of-2026/",
    "date": "2026-12-24T15:42:37.000Z",
@@ -1036,19 +1168,7 @@
    "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/09/25/The-Ocean-Solaris.jpg"
   },
   {
-   "id": "angrymetalguy-79-1798120057000",
-   "title": "Flickers from the Fen – Stoned in Gielinor III [Things You Might Have Missed 2026]",
-   "url": "https://www.angrymetalguy.com/flickers-from-the-fen-stoned-in-gielinor-iii-things-you-might-have-missed-2026/",
-   "date": "2026-12-24T13:47:37.000Z",
-   "source": "angrymetalguy",
-   "sourceName": "Angry Metal Guy",
-   "region": "americas",
-   "category": "release",
-   "excerpt": "I feel genuinely guilty that I never finished my review of Stoned in Gielinor III . I was elated that a new Flickers from the Fen was coming, but the truth is that the album’s release fell too close to the date of my…",
-   "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/Flickers-from-the-Fen-Stoned-in-Gielinor-III-01-350x350.jpg"
-  },
-  {
-   "id": "metalde-80-1798068242000",
+   "id": "metalde-90-1798068242000",
    "title": "[News] Der metal.de Adventskalender 2026 – Türchen #24!",
    "url": "https://www.metal.de/news/der-metal-de-adventskalender-2026-tuerchen-24-646017/",
    "date": "2026-12-23T23:24:02.000Z",
@@ -1060,7 +1180,7 @@
    "image": "https://www.metal.de/images/2025/12/18/Adventskalender2025_24-450x300.jpg"
   },
   {
-   "id": "invisibleoranges-81-1798061010000",
+   "id": "invisibleoranges-91-1798061010000",
    "title": "Dennis J. Seese’s Top Albums of 2026",
    "url": "https://www.invisibleoranges.com/dennis-j-seeses-top-albums-of-2026/",
    "date": "2026-12-23T21:23:30.000Z",
@@ -1072,7 +1192,7 @@
    "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/11/04/Smoulder-Witch-Wife-in-an-Alien-World.jpg"
   },
   {
-   "id": "metalde-82-1798050339000",
+   "id": "metalde-92-1798050339000",
    "title": "[Galerie] Terror – Still Suffer Tour 2026 in Karlsruhe",
    "url": "https://www.metal.de/bilder/terror-still-suffer-tour-2026-in-karlsruhe-646412/",
    "date": "2026-12-23T18:25:39.000Z",
@@ -1084,7 +1204,7 @@
    "image": "https://www.metal.de/images/2026/12/23/terror-2026-karlsruhe-substage-017-450x300.jpg"
   },
   {
-   "id": "metalde-83-1798049462000",
+   "id": "metalde-93-1798049462000",
    "title": "[Galerie] Bane – Still Suffer Tour 2026 in Karlsruhe",
    "url": "https://www.metal.de/bilder/bane-still-suffer-tour-2026-in-karlsruhe-646396/",
    "date": "2026-12-23T18:11:02.000Z",
@@ -1096,7 +1216,7 @@
    "image": "https://www.metal.de/images/2026/12/23/bane-2026-karlsruhe-substage-008-450x300.jpg"
   },
   {
-   "id": "metalinjection-84-1798049208000",
+   "id": "metalinjection-94-1798049208000",
    "title": "We Came As Romans Release Their Version of Loathe’s “Two-Way Mirror”",
    "url": "https://metalinjection.net/new-music/we-came-as-romans-release-their-version-of-loathes-two-way-mirror",
    "date": "2026-12-23T18:06:48.000Z",
@@ -1108,7 +1228,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/11/We-Came-As-Romans-2026-1024x576.png"
   },
   {
-   "id": "metalde-85-1798048678000",
+   "id": "metalde-95-1798048678000",
    "title": "[Galerie] Peace Of Mind – Still Suffer Tour 2026 in Karlsruhe",
    "url": "https://www.metal.de/bilder/peace-of-mind-still-suffer-tour-2026-in-karlsruhe-646379/",
    "date": "2026-12-23T17:57:58.000Z",
@@ -1120,7 +1240,7 @@
    "image": "https://www.metal.de/images/2026/12/23/peace-of-mind-2026-karlsruhe-substage-001-450x300.jpg"
   },
   {
-   "id": "metalde-86-1798047955000",
+   "id": "metalde-96-1798047955000",
    "title": "[Galerie] Start Today – Still Suffer Tour 2026 in Karlsruhe",
    "url": "https://www.metal.de/bilder/start-today-still-suffer-tour-2026-in-karlsruhe-646365/",
    "date": "2026-12-23T17:45:55.000Z",
@@ -1132,7 +1252,7 @@
    "image": "https://www.metal.de/images/2026/12/23/start-today-2026-karlsruhe-substage-014-450x300.jpg"
   },
   {
-   "id": "metalinjection-87-1798047184000",
+   "id": "metalinjection-97-1798047184000",
    "title": "Starset Unleashes Brand New Music Video for “p a p e r m a c h e”",
    "url": "https://metalinjection.net/new-music/starset-unleash-brand-new-music-video-for-p-a-p-e-r-m-a-c-h-e",
    "date": "2026-12-23T17:33:04.000Z",
@@ -1144,7 +1264,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/STARSET-Band-Photo-r-e-v-e-l-a-t-1-0-n-s-1024x576.png"
   },
   {
-   "id": "metalinjection-88-1798046425000",
+   "id": "metalinjection-98-1798046425000",
    "title": "Slipknot Releases New Merch Collection for 25th Anniversary of 'Iowa'",
    "url": "https://metalinjection.net/news/slipknot-releases-new-merch-collection-for-25th-anniversary-of-iowa",
    "date": "2026-12-23T17:20:25.000Z",
@@ -1156,7 +1276,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/MIMS-4-1024x576.png"
   },
   {
-   "id": "metalinjection-89-1798044599000",
+   "id": "metalinjection-99-1798044599000",
    "title": "Metal Injection's Best Albums of 2026: Staff Picks",
    "url": "https://metalinjection.net/lists/metal-injections-best-albums-of-2026-staff-picks",
    "date": "2026-12-23T16:49:59.000Z",
@@ -1168,7 +1288,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/TOP-25-BEST-METAL-ALBUMS-OF-2025-28-1024x576.png"
   },
   {
-   "id": "metalinjection-90-1798043404000",
+   "id": "metalinjection-100-1798043404000",
    "title": "Five Finger Death Punch's Zoltan Bathory Named Judo Ambassador",
    "url": "https://metalinjection.net/news/five-finger-death-punchs-zoltan-bathory-named-judo-ambassador",
    "date": "2026-12-23T16:30:04.000Z",
@@ -1180,7 +1300,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/Zoltan-Bathory-2026-IJF-1024x576.png"
   },
   {
-   "id": "metalinjection-91-1798041028000",
+   "id": "metalinjection-101-1798041028000",
    "title": "Zakk Wylde to Perform National Anthem At Rams Vs. Seahawks Christmas Day Game",
    "url": "https://metalinjection.net/news/zakk-wylde-nfl-christmas-day-game",
    "date": "2026-12-23T15:50:28.000Z",
@@ -1192,7 +1312,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2024/04/Zakk-Pantera-1024x576.jpg"
   },
   {
-   "id": "metalinjection-92-1798038030000",
+   "id": "metalinjection-102-1798038030000",
    "title": "UK’s Birmingham Airport Doubles Down On Not Renaming to ‘Ozzy Osbourne Airport’",
    "url": "https://metalinjection.net/news/birmingham-airport-rejects-ozzy-osbourne-renaming",
    "date": "2026-12-23T15:00:30.000Z",
@@ -1204,7 +1324,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2025/07/Ozzy-Ross-Halfin-1024x576.png"
   },
   {
-   "id": "metalde-93-1798015807000",
+   "id": "metalde-103-1798015807000",
    "title": "[Galerie] Ankor – EU/UK Co-Headline Tour 2026 in Karlsruhe",
    "url": "https://www.metal.de/bilder/ankor-eu-uk-co-headline-tour-2026-in-karlsruhe-646333/",
    "date": "2026-12-23T08:50:07.000Z",
@@ -1216,7 +1336,7 @@
    "image": "https://www.metal.de/images/2026/12/23/ankor-2026-karlsruhe-substage-015-450x300.jpg"
   },
   {
-   "id": "metalde-94-1798015786000",
+   "id": "metalde-104-1798015786000",
    "title": "[Galerie] Self Deception – EU/UK Co-Headline Tour 2026 in Karlsruhe",
    "url": "https://www.metal.de/bilder/self-deception-eu-uk-co-headline-tour-2026-in-karlsruhe-646307/",
    "date": "2026-12-23T08:49:46.000Z",
@@ -1228,7 +1348,7 @@
    "image": "https://www.metal.de/images/2026/12/23/self-deception-2026-karlsruhe-substage-006-450x300.jpg"
   },
   {
-   "id": "metalde-95-1798015687000",
+   "id": "metalde-105-1798015687000",
    "title": "[Galerie] Lauren Babic – EU/UK Co-Headline Tour 2026 in Karlsruhe",
    "url": "https://www.metal.de/bilder/lauren-babic-eu-uk-co-headline-tour-2026-in-karlsruhe-646280/",
    "date": "2026-12-23T08:48:07.000Z",
@@ -1240,7 +1360,7 @@
    "image": "https://www.metal.de/images/2026/12/23/lauren-babic-2026-karlsruhe-substage-005-450x300.jpg"
   },
   {
-   "id": "metalde-96-1797983859000",
+   "id": "metalde-106-1797983859000",
    "title": "[Review] Saxon – Solid Ball Of Rock",
    "url": "https://www.metal.de/reviews/saxon-solid-ball-of-rock-645149/",
    "date": "2026-12-22T23:57:39.000Z",
@@ -1252,7 +1372,7 @@
    "image": "https://www.metal.de/images/2026/12/09/Saxon-Solid-Ball-Of-Rock-Cover-Artwork-450x300.jpg"
   },
   {
-   "id": "metalde-97-1797981628000",
+   "id": "metalde-107-1797981628000",
    "title": "[News] Der metal.de Adventskalender 2026 – Türchen #23!",
    "url": "https://www.metal.de/news/der-metal-de-adventskalender-2026-tuerchen-23-646016/",
    "date": "2026-12-22T23:20:28.000Z",
@@ -1264,7 +1384,7 @@
    "image": "https://www.metal.de/images/2025/12/18/Adventskalender2025_23-450x300.jpg"
   },
   {
-   "id": "metalde-98-1797969333000",
+   "id": "metalde-108-1797969333000",
    "title": "[News] Manntra – letzte Single vor dem Albumrelease",
    "url": "https://www.metal.de/news/manntra-gemeinsame-single-name-the-liar-mit-in-extremo-veroeffentlicht-643562/",
    "date": "2026-12-22T19:55:33.000Z",
@@ -1276,7 +1396,7 @@
    "image": "https://www.metal.de/images/2026/11/24/ManntraWildHuntGroup1_Photo-Credit_Marko-Matijevic-Sekul-450x300.png"
   },
   {
-   "id": "metalde-99-1797969330000",
+   "id": "metalde-109-1797969330000",
    "title": "[Tour] Blutengel – Schatten:Welt Tour",
    "url": "https://www.metal.de/touren/blutengel-schattenwelt-tour-646279/",
    "date": "2026-12-22T19:55:30.000Z",
@@ -1288,7 +1408,7 @@
    "image": "https://www.metal.de/images/2017/08/24/170813-BLUTENGEL-MERALUNA2017-2-450x300.jpg"
   },
   {
-   "id": "metalinjection-100-1797966236000",
+   "id": "metalinjection-110-1797966236000",
    "title": "Watch Chat Pile Play An Insane Set in a Forest at Palp Festival",
    "url": "https://metalinjection.net/news/watch-chat-pile-play-an-insane-set-in-a-forest-at-palp-festival",
    "date": "2026-12-22T19:03:56.000Z",
@@ -1300,7 +1420,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/08/unnamed-2-900x576.jpg"
   },
   {
-   "id": "metalinjection-101-1797964011000",
+   "id": "metalinjection-111-1797964011000",
    "title": "Atmospheric Black Metal Band Skagos Releases Album For Winter Solstice 'Stricken'",
    "url": "https://metalinjection.net/new-music/atmospheric-black-metal-band-skagos-releases-album-for-winter-solstice-stricken",
    "date": "2026-12-22T18:26:51.000Z",
@@ -1312,7 +1432,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.18.11-AM-1024x576.png"
   },
   {
-   "id": "metalinjection-102-1797958337000",
+   "id": "metalinjection-112-1797958337000",
    "title": "Watch: Ladrones Drop New Video For \"Perdido\" Featuring Prayers",
    "url": "https://metalinjection.net/new-music/ladrones-new-song-perdido-featuring-prayers",
    "date": "2026-12-22T16:52:17.000Z",
@@ -1324,7 +1444,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/ladrones-2026-1024x576.jpg"
   },
   {
-   "id": "metalinjection-103-1797955279000",
+   "id": "metalinjection-113-1797955279000",
    "title": "Faith No More's Mike Patton Pays Tribute to Late NHL Goaltender Antti Niemi",
    "url": "https://metalinjection.net/news/faith-no-mores-mike-patton-pays-tribute-to-late-nhl-goaltender-antti-niemi",
    "date": "2026-12-22T16:01:19.000Z",
@@ -1336,19 +1456,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/Mike-Patton-2026-1-1024x576.png"
   },
   {
-   "id": "metalde-104-1797955239000",
-   "title": "[Special] Die persönliche Top 10 von …",
-   "url": "https://www.metal.de/specials/die-persoenliche-top-10-von-5-646131/",
-   "date": "2026-12-22T16:00:39.000Z",
-   "source": "metalde",
-   "sourceName": "Metal.de",
-   "region": "europe",
-   "category": "review",
-   "excerpt": "Welche Musik läuft eigentlich bei Damiano Fedeli abseits seiner Band Nihilo? 🤘 Der Musiker der Schweizer Death-Metal-Band hat für unsere Reihe „Persönliche Top 10“ seine zehn ganz persönlichen Lieblingssongs…",
-   "image": "https://www.metal.de/images/2026/12/21/Nihilo-450x300.png"
-  },
-  {
-   "id": "metalde-105-1797946236000",
+   "id": "metalde-114-1797946236000",
    "title": "[Review] Rosetta – Temporal Lapse",
    "url": "https://www.metal.de/reviews/rosetta-temporal-lapse-646259/",
    "date": "2026-12-22T13:30:36.000Z",
@@ -1360,7 +1468,7 @@
    "image": "https://www.metal.de/images/2026/12/22/rosetta-temporal-lapse-316x300.jpg"
   },
   {
-   "id": "metalde-106-1797939066000",
+   "id": "metalde-115-1797939066000",
    "title": "[Review] Wayfarer – Riders Of The Setting Sun",
    "url": "https://www.metal.de/reviews/wayfarer-riders-of-the-setting-sun-646251/",
    "date": "2026-12-22T11:31:06.000Z",
@@ -1372,7 +1480,7 @@
    "image": "https://www.metal.de/images/2026/12/22/Wayfarer-–-Riders-Of-The-Setting-Sun-450x300.jpg"
   },
   {
-   "id": "metalde-107-1797895228000",
+   "id": "metalde-116-1797895228000",
    "title": "[News] Der metal.de Adventskalender 2026 – Türchen #22!",
    "url": "https://www.metal.de/news/der-metal-de-adventskalender-2026-tuerchen-22-646015/",
    "date": "2026-12-21T23:20:28.000Z",
@@ -1384,67 +1492,7 @@
    "image": "https://www.metal.de/images/2025/12/01/Adventskalender2025_22-450x300.jpg"
   },
   {
-   "id": "metalde-108-1797888835000",
-   "title": "[Tour] Musa Dagh – Endurance Tour 2027",
-   "url": "https://www.metal.de/touren/musa-dagh-endurance-tour-2027-646245/",
-   "date": "2026-12-21T21:33:55.000Z",
-   "source": "metalde",
-   "sourceName": "Metal.de",
-   "region": "europe",
-   "category": "tour",
-   "excerpt": "Der Beitrag Musa Dagh – Endurance Tour 2027 erschien zuerst auf metal.de .",
-   "image": "https://www.metal.de/images/2026/12/21/Endurance-Tour-2027-450x300.jpg"
-  },
-  {
-   "id": "metalde-109-1797887120000",
-   "title": "[Tour] Flash Forward – Splinter Tour 2027",
-   "url": "https://www.metal.de/touren/flash-forward-splinter-tour-2027-646234/",
-   "date": "2026-12-21T21:05:20.000Z",
-   "source": "metalde",
-   "sourceName": "Metal.de",
-   "region": "europe",
-   "category": "tour",
-   "excerpt": "Der Beitrag Flash Forward – Splinter Tour 2027 erschien zuerst auf metal.de .",
-   "image": "https://www.metal.de/images/2026/12/21/Flash-Forward-Splinter-Tour-2027-450x300.png"
-  },
-  {
-   "id": "metalde-110-1797886425000",
-   "title": "[Tour] HERETOIR – Solastalgia Over Europe Part 2",
-   "url": "https://www.metal.de/touren/heretoir-solastalgia-over-europe-part-2-646210/",
-   "date": "2026-12-21T20:53:45.000Z",
-   "source": "metalde",
-   "sourceName": "Metal.de",
-   "region": "europe",
-   "category": "tour",
-   "excerpt": "HERETOIR bringen gemeinsam mit E-L-R Dunkelheit und Schwere auf die Bühne. Der Beitrag HERETOIR – Solastalgia Over Europe Part 2 erschien zuerst auf metal.de .",
-   "image": "https://www.metal.de/images/2026/12/21/Tourpraesi_20261221_213012_0000-450x300.png"
-  },
-  {
-   "id": "metalde-111-1797886074000",
-   "title": "[Tour] STILL TALK and Catapults – Co-Headline Tour 2027",
-   "url": "https://www.metal.de/touren/still-talk-and-catapults-co-headline-tour-2027-646224/",
-   "date": "2026-12-21T20:47:54.000Z",
-   "source": "metalde",
-   "sourceName": "Metal.de",
-   "region": "europe",
-   "category": "tour",
-   "excerpt": "Der Beitrag STILL TALK and Catapults – Co-Headline Tour 2027 erschien zuerst auf metal.de .",
-   "image": "https://www.metal.de/images/2026/12/21/still-talk-2027-450x300.jpeg"
-  },
-  {
-   "id": "metalde-112-1797882593000",
-   "title": "[Galerie] System Of A Stu – Konzert Rockfabrik in Übach-Palenberg",
-   "url": "https://www.metal.de/bilder/system-of-a-stu-konzert-rockfabrik-in-uebach-palenberg-646182/",
-   "date": "2026-12-21T19:49:53.000Z",
-   "source": "metalde",
-   "sourceName": "Metal.de",
-   "region": "europe",
-   "category": "news",
-   "excerpt": "Der Beitrag System Of A Stu – Konzert Rockfabrik in Übach-Palenberg erschien zuerst auf metal.de .",
-   "image": "https://www.metal.de/images/2026/12/21/system-of-a-stu-2026-uebach-palenberg-rockfabrik-001-450x300.jpg"
-  },
-  {
-   "id": "metalinjection-113-1797875853000",
+   "id": "metalinjection-117-1797875853000",
    "title": "Smashing Pumpkins Set to Play ‘Dick Clark's New Year's Rockin' Eve 2027’ With My Chemical Romance’s Frank Iero",
    "url": "https://metalinjection.net/news/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero",
    "date": "2026-12-21T17:57:33.000Z",
@@ -1456,7 +1504,7 @@
    "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/TOP-25-BEST-METAL-ALBUMS-OF-2025-27-1024x576.png"
   },
   {
-   "id": "invisibleoranges-114-1797875437000",
+   "id": "invisibleoranges-118-1797875437000",
    "title": "Brandon Corsair’s Top Albums of 2026",
    "url": "https://www.invisibleoranges.com/brandon-corsairs-top-albums-of-2026/",
    "date": "2026-12-21T17:50:37.000Z",
@@ -1468,43 +1516,7 @@
    "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/12/05/Lex-Legion-Lex-Legion.jpg"
   },
   {
-   "id": "metalinjection-115-1797872174000",
-   "title": "Looks Like In Flames Is Teasing Something Big In 2027",
-   "url": "https://metalinjection.net/news/looks-like-in-flames-is-teasing-something-big-in-2027",
-   "date": "2026-12-21T16:56:14.000Z",
-   "source": "metalinjection",
-   "sourceName": "Metal Injection",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "There is now an exclusive mailing list for 'album updates.' The post Looks Like In Flames Is Teasing Something Big In 2027 appeared first on Metal Injection .",
-   "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/11/3.-In-Flames-0667-1024x576.jpg"
-  },
-  {
-   "id": "metalinjection-116-1797868752000",
-   "title": "Watch: Motionless In White, Dayseeker, The Devil Wears Prada on Unity in Metalcore",
-   "url": "https://metalinjection.net/video/watch-motionless-in-white-dayseeker-the-devil-wears-prada-on-unity-in-metalcore",
-   "date": "2026-12-21T15:59:12.000Z",
-   "source": "metalinjection",
-   "sourceName": "Metal Injection",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "Metal Injection's Editor-in-Chief John Hill sat down with Chris Motionless of Motionless in White, Rory Rodriguez of Dayseeker, and Mike Hranica of The Devil Wears Prada for a chat at […] The post Watch: Motionless In…",
-   "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/Untitled_Design_-_2026-12-21T072031.021-1024x576.png"
-  },
-  {
-   "id": "metalinjection-117-1797864670000",
-   "title": "Watch: Lorna Shore's Will Ramos Tackles \"In Darkness\" During Vocal One-Take Video",
-   "url": "https://metalinjection.net/news/watch-lorna-shores-will-ramos-tackles-in-darkness-during-vocal-one-take-video",
-   "date": "2026-12-21T14:51:10.000Z",
-   "source": "metalinjection",
-   "sourceName": "Metal Injection",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "Will Ramos flexes his vocal capabilities in this new one-take. The post Watch: Lorna Shore's Will Ramos Tackles \"In Darkness\" During Vocal One-Take Video appeared first on Metal Injection .",
-   "image": "https://cdn-p.smehost.net/sites/7f9737f2506941499994d771a29ad47a/wp-content/uploads/2026/12/Will-Ramos-2026-1024x576.png"
-  },
-  {
-   "id": "invisibleoranges-118-1797775500000",
+   "id": "invisibleoranges-119-1797775500000",
    "title": "Calvary and Veins Like Vines Cap Off 2026 In Chilling Fashion (Album Review)",
    "url": "https://www.invisibleoranges.com/calvary-and-veins-like-vines-cap-off-2026-in-chilling-fashion-album-review/",
    "date": "2026-12-20T14:05:00.000Z",
@@ -1516,7 +1528,7 @@
    "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/12/19/Calvary-Veins-like-Vines.jpg"
   },
   {
-   "id": "invisibleoranges-119-1797694464000",
+   "id": "invisibleoranges-120-1797694464000",
    "title": "Eric Wing’s Top Albums of 2026",
    "url": "https://www.invisibleoranges.com/eric-wings-top-albums-of-2026/",
    "date": "2026-12-19T15:34:24.000Z",
@@ -1526,18 +1538,6 @@
    "category": "news",
    "excerpt": "I have to be honest, 2026 has been a weird year for me. I’ve had some of my highest highs and some real low lows, but even when the horrors persist, so do I. Not only do I persist, but my constant hunt for new music…",
    "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/12/05/Silent-Millenia-Nightmare-Enthroned.jpg"
-  },
-  {
-   "id": "invisibleoranges-120-1797528874000",
-   "title": "Steve Lampiris’ Top Albums of 2026",
-   "url": "https://www.invisibleoranges.com/steve-lampiris-top-albums-of-2026/",
-   "date": "2026-12-17T17:34:34.000Z",
-   "source": "invisibleoranges",
-   "sourceName": "Invisible Oranges",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "Well. 2026 has been A Year, and a bewildering one to say the least. It started off at the darkest possible moment, and ended on a (kinda) hopeful note—sorta like the third movie of a trilogy. Truly fascinating stuff.…",
-   "image": "https://media.invisibleoranges.com/qcerjudxrp/uploads/2026/12/03/Witch-Ripper-Through-the-Hourglass.jpg"
   },
   {
    "id": "metalsucks-121-1797433200000",
@@ -1574,18 +1574,6 @@
    "category": "news",
    "excerpt": "It’s Smokey Goretooth here to bring you a new “Do I Suck?,” MetalSucks’ version of “Am I The Asshole?,” where we take real-life horror stories and present them to our readers to decide whether the OP sucks for some…",
    "image": "https://cdn-p.smehost.net/sites/2ed48fdcc3904f548299cd86d78e9885/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-1.50.38-PM-520x325.png"
-  },
-  {
-   "id": "metalsucks-124-1796742000000",
-   "title": "DISGRUNTLED DAD REVIEWS With DAVE MUSTCOMPLAIN: INFANT ANNIHILATOR – THE SOMNIAL PLUNGE Into CYCLIC EBULLITION",
-   "url": "https://www.metalsucks.net/2026/12/08/disgruntled-dad-reviews-with-dave-mustcomplain-infant-annihilator-the-somnial-plunge-into-cyclic-ebullition/",
-   "date": "2026-12-08T15:00:00.000Z",
-   "source": "metalsucks",
-   "sourceName": "MetalSucks",
-   "region": "americas",
-   "category": "news",
-   "excerpt": "OK, what? Here I’ve been in recent weeks, magnanimous with my undeserved positive reviews of these shitting bands, and what does MetalSucks throw at me? Some band called Infant Annihilator . Fucking fantastic. So, not…",
-   "image": "https://cdn-p.smehost.net/sites/2ed48fdcc3904f548299cd86d78e9885/wp-content/uploads/2026/12/DDR-Template-NEW-520x325.jpg"
   }
  ]
 }
